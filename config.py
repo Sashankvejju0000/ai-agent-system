@@ -1,0 +1,21 @@
+# LLM
+# BEST GROQ MODEL FOR QUALITY
+GROQ_MODEL = "llama-3.1-8b-instant"
+
+
+# Temperatures
+TEMPERATURE_PLANNER = 0.2
+TEMPERATURE_AGENT = 0.4
+
+# Agents
+PLANNER_AGENT_NAME = "PlannerAgent"
+EXECUTOR_AGENT_NAME = "ExecutorAgent"
+VERIFIER_AGENT_NAME = "VerifierAgent"
+
+# Retry
+CONFIDENCE_THRESHOLD = 0.75
+MAX_RETRIES = 2
+
+# Vector memory
+VECTOR_STORE_PATH = "data/faiss_index"
+TOP_K_MEMORY = 3

@@ -1,0 +1,11 @@
+openai
+python-dotenv
+faiss-cpu
+numpy
+sentence-transformers
+fastapi
+uvicorn
+fastapi
+uvicorn
+openai
+python-dotenv
